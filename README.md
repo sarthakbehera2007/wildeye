@@ -1,4 +1,5 @@
 # WildEye — Intelligent Wildlife Monitoring & Protection System
+> WildEye is not just another wildlife-detection drone. It is an AI-assisted wildlife intelligence and response-coordination platform.
 > **Detect. Protect. Coexist.**
 
 WildEye is an aerospace command-center and autonomous drone fleet platform designed for national parks, wildlife sanctuaries, and anti-poaching units. It provides real-time wildlife object-detection review, human–wildlife conflict mitigation, autonomous UAV mission teleoperation, interactive risk GIS mapping, multi-agency incident dispatch, and veterinary rescue tracking.
